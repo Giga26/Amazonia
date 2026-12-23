@@ -1,0 +1,60 @@
+<!-- Página Inicial do Portal Eleitoral Amazônia -->
+
+<%-include('partials/header.ejs')%>
+
+<div style="padding: 2rem;">
+    <div class="welcome-section">
+        <h1 style="color: #2e7d32; margin-bottom: 0.5rem;">AMAZÔNIA</h1>
+        <h2 style="color: #4caf50; font-weight: normal; margin-bottom: 1rem;">PORTAL ELEITORAL</h2>
+        <p style="font-size: 1.1rem; max-width: 700px; line-height: 1.8; color: #666;">
+            Bem-vindo ao Portal Eleitoral da Amazônia! Este portal serve como centro de informação e 
+            engajamento para a comunidade do servidor de Discord Amazônia. Aqui você encontrará 
+            novidades, atualizações sobre eventos eleitorais e muito mais.
+        </p>
+    </div>
+
+    <div style="margin-top: 2rem; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.5rem;">
+        <!-- Cartão de Informações -->
+        <div style="background: white; padding: 1.5rem; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.1);">
+            <h3 style="color: #2e7d32; margin-bottom: 0.5rem;">📢 Informações</h3>
+            <p style="color: #666; font-size: 0.95rem;">
+                Mantenha-se atualizado com todas as notícias e informações importantes sobre o 
+                portal eleitoral da Amazônia.
+            </p>
+        </div>
+
+        <!-- Cartão de Eventos -->
+        <div style="background: white; padding: 1.5rem; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.1);">
+            <h3 style="color: #2e7d32; margin-bottom: 0.5rem;">📅 Eventos</h3>
+            <p style="color: #666; font-size: 0.95rem;">
+                Confira a programação de eventos especiais e participação da comunidade.
+            </p>
+        </div>
+
+        <!-- Cartão de Comunidade -->
+        <div style="background: white; padding: 1.5rem; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.1);">
+            <h3 style="color: #2e7d32; margin-bottom: 0.5rem;">👥 Comunidade</h3>
+            <p style="color: #666; font-size: 0.95rem;">
+                Conheça os membros ativos e participe das discussões no servidor Discord.
+            </p>
+        </div>
+    </div>
+
+    <!-- Rodapé interno (o footer principal será renderizado pelo layout) -->
+    <div style="text-align: center; padding: 1rem; color: #666; font-size: 0.9rem;">
+        <p>Explore o portal para descobrir mais sobre a Amazônia</p>
+    </div>
+</div>
+
+<%-include('partials/footer.ejs')%>
+
+<style>
+    .welcome-section {
+        text-align: center;
+        margin-bottom: 2rem;
+    }
+    
+    h1, h2 {
+        color: var(--primary-color);
+    }
+</style>

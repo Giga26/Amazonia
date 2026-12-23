@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title><%= pageTitle || 'Portal Eleitoral Amazônia' %></title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <!-- Inclui o cabeçalho -->
+    <%= include '../partials/header.ejs' %>
+
+    <!-- Conteúdo principal -->
+    <main class="main-content">
+        <% if (pageTitle === 'AMAZÔNIA - Portal Eleitoral' || pageTitle.includes('Portal')) { %>
+            <div class="hero-section">
+                <h1><%= pageTitle %></h1>
+                <p>Bem-vindo ao portal eleitoral da Amazônia</p>
+            </div>
+        <% } %>
+
+        <!-- Renderiza o conteúdo específico da página -->
+        <div class="content-container">
+            <%= body %>
+        </div>
+    </main>
+
+    <!-- Inclui o rodapé -->
+    <%= include '../partials/footer.ejs' %>
+
+    <!-- Scripts públicos -->
+    <script src="/js/main.js"></script>
+</body>
+</html>
